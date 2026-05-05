@@ -185,15 +185,13 @@ async def get_energy_records(
     # Calculate offset
     offset = (page - 1) * page_size
     
-    # Get records
-    if region:
-        all_records = repository.EnergyRepository.get_by_region(db, region)
-    else:
-        all_records = repository.EnergyRepository.get_all_energy_records(db)
-    
-    # Paginate
-    total = len(all_records)
-    records = all_records[offset:offset + page_size]
+    # Paginate directly in DB for better performance on large datasets
+    records, total = repository.EnergyRepository.get_paginated(
+        db=db,
+        offset=offset,
+        page_size=page_size,
+        region=region
+    )
     
     return schemas.PaginatedResponse(
         items=[schemas.EnergyRecordResponse.model_validate(r) for r in records],

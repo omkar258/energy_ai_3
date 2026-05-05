@@ -2407,3 +2407,353 @@
 2026-02-22 04:24:31 | WARNING  | [Alert Agent] Alert generated: [MEDIUM] Regional Load Imbalance Detected - Significant load imbalance detected. Michigan: region avg: 4000.00 MW, Connecticut region avg: 0.00 MW. Ratio: 4000000000.00x. Consider load redistribution.
 2026-02-22 04:25:43 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
 2026-02-22 04:25:43 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-02-22 04:35:28 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-02-22 04:35:29 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-02-22 04:35:29 | INFO     | [Prediction Agent] Prediction Agent performing: anomaly_detection
+2026-02-22 04:35:29 | INFO     | [Prediction Agent] Prediction Agent completed: anomaly_detection
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Alert Agent performing: comprehensive_monitoring
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_North
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_Iowa: Minnesota:
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_Pennsylvania: Indiana County;
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_Michigan:
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_Pennsylvania: Greene County;
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_Louisiana:
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_Michigan:
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_Ohio: Gallia County;
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_Alabama: Georgia:
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_West
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_Louisiana
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_Florida: Putnam County;
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_Texas: Cameron County;
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_Texas: Montgomery County;
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_Michigan:
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_Pennsylvania: Greene County;
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_Indiana: Hendricks County;
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_Texas: Lubbock County; New Mexico:
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_Texas: Lubbock County;
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South Dakota:
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_Washington: King County;
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_Texas: Bowie County;
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_Texas: Jasper County, Tyler County;
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_California: Sacramento County;
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Suppressed duplicate alert: load_imbalance_None
+2026-02-22 04:35:29 | INFO     | [Alert Agent] Alert Agent completed: comprehensive_monitoring
+2026-02-22 04:38:33 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-02-22 04:38:33 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-02-22 12:11:12 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-02-22 12:11:13 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-02-22 16:06:20 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-02-22 16:06:20 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-02-22 16:09:54 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-02-22 16:09:54 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-02-22 16:11:34 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-02-22 16:11:34 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-02-22 16:11:34 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-02-22 16:11:34 | INFO     | [Prediction Agent] Prediction Agent performing: anomaly_detection
+2026-02-22 16:11:35 | INFO     | [Prediction Agent] Prediction Agent completed: anomaly_detection
+2026-02-22 16:11:35 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-02-22 16:11:35 | INFO     | [Alert Agent] Alert Agent performing: comprehensive_monitoring
+2026-02-22 16:11:35 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 16:11:35 | INFO     | [Alert Agent] Alert Agent completed: comprehensive_monitoring
+2026-02-22 16:11:35 | WARNING  | [Alert Agent] Alert generated: [MEDIUM] Peak Demand Alert - North - Energy demand in North has exceeded threshold. Current: 650.50 MW, Threshold: 600.00 MW (8.4% over limit)
+2026-02-22 16:11:35 | WARNING  | [Alert Agent] Alert generated: [HIGH] Extended Outage - South - The South region experienced an extended outage. Duration: 5.0 hours, Threshold: 3.0 hours. Immediate attention required.
+2026-02-22 16:11:35 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - North - Anomalous energy consumption detected in North. Demand: 650.50 MW on 2023-12-31. This pattern deviates significantly from historical trends.
+2026-02-22 16:11:35 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - West - Anomalous energy consumption detected in West. Demand: 335.40 MW on 2024-01-01. This pattern deviates significantly from historical trends.
+2026-02-22 16:16:01 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-02-22 16:16:01 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-02-22 16:16:09 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-02-22 16:16:09 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-02-22 16:16:17 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-02-22 16:16:17 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-02-22 16:16:48 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-02-22 16:16:48 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-02-22 16:16:48 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-02-22 16:16:48 | INFO     | [Prediction Agent] Prediction Agent performing: anomaly_detection
+2026-02-22 16:16:48 | INFO     | [Prediction Agent] Prediction Agent completed: anomaly_detection
+2026-02-22 16:16:48 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-02-22 16:16:48 | INFO     | [Alert Agent] Alert Agent performing: comprehensive_monitoring
+2026-02-22 16:16:48 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 16:16:48 | INFO     | [Alert Agent] Alert Agent completed: comprehensive_monitoring
+2026-02-22 16:16:48 | WARNING  | [Alert Agent] Alert generated: [MEDIUM] Peak Demand Alert - North - Energy demand in North has exceeded threshold. Current: 650.50 MW, Threshold: 600.00 MW (8.4% over limit)
+2026-02-22 16:16:48 | WARNING  | [Alert Agent] Alert generated: [HIGH] Extended Outage - South - The South region experienced an extended outage. Duration: 5.0 hours, Threshold: 3.0 hours. Immediate attention required.
+2026-02-22 16:16:48 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - North - Anomalous energy consumption detected in North. Demand: 650.50 MW on 2023-12-31. This pattern deviates significantly from historical trends.
+2026-02-22 16:16:48 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - West - Anomalous energy consumption detected in West. Demand: 335.40 MW on 2024-01-01. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:29 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-02-22 16:18:29 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-02-22 16:18:30 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-02-22 16:18:30 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-02-22 16:18:30 | INFO     | [Prediction Agent] Prediction Agent performing: anomaly_detection
+2026-02-22 16:18:30 | INFO     | [Prediction Agent] Prediction Agent completed: anomaly_detection
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Alert Agent performing: comprehensive_monitoring
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_North
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_North
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_Michigan:
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_West
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_West
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_West
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_West
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-02-22 16:18:30 | INFO     | [Alert Agent] Alert Agent completed: comprehensive_monitoring
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [MEDIUM] Peak Demand Alert - North - Energy demand in North has exceeded threshold. Current: 650.50 MW, Threshold: 600.00 MW (8.4% over limit)
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - South - Energy demand in South has exceeded threshold. Current: 800.00 MW, Threshold: 600.00 MW (33.3% over limit)
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - Iowa: Minnesota: - Energy demand in Iowa: Minnesota: has exceeded threshold. Current: 2200.00 MW, Threshold: 600.00 MW (266.7% over limit)
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - Pennsylvania: Indiana County; - Energy demand in Pennsylvania: Indiana County; has exceeded threshold. Current: 1711.00 MW, Threshold: 600.00 MW (185.2% over limit)
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - Michigan: - Energy demand in Michigan: has exceeded threshold. Current: 5800.00 MW, Threshold: 600.00 MW (866.7% over limit)
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [LOW] Peak Demand Alert - Pennsylvania: Greene County; - Energy demand in Pennsylvania: Greene County; has exceeded threshold. Current: 621.00 MW, Threshold: 600.00 MW (3.5% over limit)
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - Louisiana: - Energy demand in Louisiana: has exceeded threshold. Current: 882.50 MW, Threshold: 600.00 MW (47.1% over limit)
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - Ohio: Gallia County; - Energy demand in Ohio: Gallia County; has exceeded threshold. Current: 2000.00 MW, Threshold: 600.00 MW (233.3% over limit)
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - Alabama: Georgia: - Energy demand in Alabama: Georgia: has exceeded threshold. Current: 1158.00 MW, Threshold: 600.00 MW (93.0% over limit)
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [HIGH] Extended Outage - South - The South region experienced an extended outage. Duration: 5.0 hours, Threshold: 3.0 hours. Immediate attention required.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - North - Anomalous energy consumption detected in North. Demand: 380.20 MW on 2024-01-01. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - East - Anomalous energy consumption detected in East. Demand: 360.80 MW on 2024-01-01. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - South - Anomalous energy consumption detected in South. Demand: 340.50 MW on 2024-01-01. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - West - Anomalous energy consumption detected in West. Demand: 430.20 MW on 2023-12-30. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Louisiana - Anomalous energy consumption detected in Louisiana. Demand: 0.00 MW on 2023-06-20. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Florida: Putnam County; - Anomalous energy consumption detected in Florida: Putnam County;. Demand: 0.00 MW on 2023-05-22. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - Texas: Cameron County; - Anomalous energy consumption detected in Texas: Cameron County;. Demand: 0.00 MW on 2023-04-08. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Texas: Montgomery County; - Anomalous energy consumption detected in Texas: Montgomery County;. Demand: 0.00 MW on 2023-03-28. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Michigan: - Anomalous energy consumption detected in Michigan:. Demand: 5800.00 MW on 2023-03-25. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Pennsylvania: Greene County; - Anomalous energy consumption detected in Pennsylvania: Greene County;. Demand: 621.00 MW on 2023-03-22. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Indiana: Hendricks County; - Anomalous energy consumption detected in Indiana: Hendricks County;. Demand: 0.00 MW on 2023-03-08. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - Texas: Lubbock County; New Mexico: - Anomalous energy consumption detected in Texas: Lubbock County; New Mexico:. Demand: 0.00 MW on 2023-03-07. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Texas: Lubbock County; - Anomalous energy consumption detected in Texas: Lubbock County;. Demand: 0.00 MW on 2023-03-07. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - South Dakota: - Anomalous energy consumption detected in South Dakota:. Demand: 0.00 MW on 2023-02-22. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Washington: King County; - Anomalous energy consumption detected in Washington: King County;. Demand: 0.00 MW on 2023-01-26. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Texas: Bowie County; - Anomalous energy consumption detected in Texas: Bowie County;. Demand: 0.00 MW on 2023-01-08. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - Texas: Jasper County, Tyler County; - Anomalous energy consumption detected in Texas: Jasper County, Tyler County;. Demand: 20.00 MW on 2023-01-07. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - California: Sacramento County; - Anomalous energy consumption detected in California: Sacramento County;. Demand: 458.00 MW on 2023-01-07. This pattern deviates significantly from historical trends.
+2026-02-22 16:18:30 | WARNING  | [Alert Agent] Alert generated: [MEDIUM] Regional Load Imbalance Detected - Significant load imbalance detected. Michigan: region avg: 4000.00 MW, Connecticut region avg: 0.00 MW. Ratio: 4000000000.00x. Consider load redistribution.
+2026-02-22 16:18:31 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-02-22 16:18:31 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-02-22 16:18:31 | INFO     | [Prediction Agent] Prediction Agent performing: anomaly_detection
+2026-02-22 16:18:31 | INFO     | [Prediction Agent] Prediction Agent completed: anomaly_detection
+2026-02-22 16:19:02 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-02-22 16:19:02 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-02-22 16:19:24 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-02-22 16:19:24 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-02-22 16:19:25 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-02-22 16:19:25 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-02-22 16:19:25 | INFO     | [Prediction Agent] Prediction Agent performing: anomaly_detection
+2026-02-22 16:19:26 | INFO     | [Prediction Agent] Prediction Agent completed: anomaly_detection
+2026-04-17 20:07:08 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-17 20:07:08 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-18 02:24:11 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-18 02:24:11 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-18 02:35:16 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-18 02:35:16 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-18 02:35:58 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-18 02:35:58 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-18 02:36:32 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-18 02:36:32 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-18 02:40:15 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-18 02:40:15 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-18 02:42:25 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-04-18 02:42:25 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-04-18 02:42:25 | INFO     | [Prediction Agent] Prediction Agent performing: anomaly_detection
+2026-04-18 02:42:26 | INFO     | [Prediction Agent] Prediction Agent completed: anomaly_detection
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Alert Agent performing: comprehensive_monitoring
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: peak_demand_Michigan:
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: outage_duration_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_West
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_West
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_West
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_West
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_West
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_South
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_East
+2026-04-18 02:42:26 | INFO     | [Alert Agent] Alert Agent completed: comprehensive_monitoring
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [MEDIUM] Peak Demand Alert - North - Energy demand in North has exceeded threshold. Current: 650.50 MW, Threshold: 600.00 MW (8.4% over limit)
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - South - Energy demand in South has exceeded threshold. Current: 800.00 MW, Threshold: 600.00 MW (33.3% over limit)
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - Iowa: Minnesota: - Energy demand in Iowa: Minnesota: has exceeded threshold. Current: 2200.00 MW, Threshold: 600.00 MW (266.7% over limit)
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - Pennsylvania: Indiana County; - Energy demand in Pennsylvania: Indiana County; has exceeded threshold. Current: 1711.00 MW, Threshold: 600.00 MW (185.2% over limit)
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - Michigan: - Energy demand in Michigan: has exceeded threshold. Current: 5800.00 MW, Threshold: 600.00 MW (866.7% over limit)
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [LOW] Peak Demand Alert - Pennsylvania: Greene County; - Energy demand in Pennsylvania: Greene County; has exceeded threshold. Current: 621.00 MW, Threshold: 600.00 MW (3.5% over limit)
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - Louisiana: - Energy demand in Louisiana: has exceeded threshold. Current: 882.50 MW, Threshold: 600.00 MW (47.1% over limit)
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - Ohio: Gallia County; - Energy demand in Ohio: Gallia County; has exceeded threshold. Current: 2000.00 MW, Threshold: 600.00 MW (233.3% over limit)
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Peak Demand Alert - Alabama: Georgia: - Energy demand in Alabama: Georgia: has exceeded threshold. Current: 1158.00 MW, Threshold: 600.00 MW (93.0% over limit)
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [HIGH] Extended Outage - South - The South region experienced an extended outage. Duration: 5.0 hours, Threshold: 3.0 hours. Immediate attention required.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - South - Anomalous energy consumption detected in South. Demand: 340.50 MW on 2024-01-01. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - North - Anomalous energy consumption detected in North. Demand: 380.20 MW on 2024-01-01. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - West - Anomalous energy consumption detected in West. Demand: 430.20 MW on 2023-12-30. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - East - Anomalous energy consumption detected in East. Demand: 465.90 MW on 2023-12-30. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Louisiana - Anomalous energy consumption detected in Louisiana. Demand: 0.00 MW on 2023-06-20. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Florida: Putnam County; - Anomalous energy consumption detected in Florida: Putnam County;. Demand: 0.00 MW on 2023-05-22. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - Texas: Cameron County; - Anomalous energy consumption detected in Texas: Cameron County;. Demand: 0.00 MW on 2023-04-08. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Texas: Montgomery County; - Anomalous energy consumption detected in Texas: Montgomery County;. Demand: 0.00 MW on 2023-03-28. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Michigan: - Anomalous energy consumption detected in Michigan:. Demand: 5800.00 MW on 2023-03-25. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Pennsylvania: Greene County; - Anomalous energy consumption detected in Pennsylvania: Greene County;. Demand: 621.00 MW on 2023-03-22. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Indiana: Hendricks County; - Anomalous energy consumption detected in Indiana: Hendricks County;. Demand: 0.00 MW on 2023-03-08. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - Texas: Lubbock County; New Mexico: - Anomalous energy consumption detected in Texas: Lubbock County; New Mexico:. Demand: 0.00 MW on 2023-03-07. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Texas: Lubbock County; - Anomalous energy consumption detected in Texas: Lubbock County;. Demand: 0.00 MW on 2023-03-07. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - South Dakota: - Anomalous energy consumption detected in South Dakota:. Demand: 0.00 MW on 2023-02-22. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Washington: King County; - Anomalous energy consumption detected in Washington: King County;. Demand: 0.00 MW on 2023-01-26. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - Texas: Bowie County; - Anomalous energy consumption detected in Texas: Bowie County;. Demand: 0.00 MW on 2023-01-08. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - Texas: Jasper County, Tyler County; - Anomalous energy consumption detected in Texas: Jasper County, Tyler County;. Demand: 20.00 MW on 2023-01-07. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - California: Sacramento County; - Anomalous energy consumption detected in California: Sacramento County;. Demand: 458.00 MW on 2023-01-07. This pattern deviates significantly from historical trends.
+2026-04-18 02:42:26 | WARNING  | [Alert Agent] Alert generated: [MEDIUM] Regional Load Imbalance Detected - Significant load imbalance detected. Michigan: region avg: 4000.00 MW, Connecticut region avg: 0.00 MW. Ratio: 4000000000.00x. Consider load redistribution.
+2026-04-18 02:45:39 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-04-18 02:45:39 | INFO     | [Prediction Agent] No energy records provided for forecasting
+2026-04-18 02:46:16 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-04-18 02:46:16 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-04-20 20:37:33 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-20 20:37:33 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-20 20:42:13 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-20 20:42:13 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-04-20 20:42:13 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-04-20 20:42:13 | INFO     | [Prediction Agent] Prediction Agent performing: anomaly_detection
+2026-04-20 20:42:13 | INFO     | [Prediction Agent] Prediction Agent completed: anomaly_detection
+2026-04-20 20:42:13 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-20 20:42:13 | INFO     | [Alert Agent] Alert Agent performing: comprehensive_monitoring
+2026-04-20 20:42:13 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-20 20:42:13 | INFO     | [Alert Agent] Alert Agent completed: comprehensive_monitoring
+2026-04-20 20:42:13 | WARNING  | [Alert Agent] Alert generated: [MEDIUM] Peak Demand Alert - North - Energy demand in North has exceeded threshold. Current: 650.50 MW, Threshold: 600.00 MW (8.4% over limit)
+2026-04-20 20:42:13 | WARNING  | [Alert Agent] Alert generated: [HIGH] Extended Outage - South - The South region experienced an extended outage. Duration: 5.0 hours, Threshold: 3.0 hours. Immediate attention required.
+2026-04-20 20:42:13 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - North - Anomalous energy consumption detected in North. Demand: 650.50 MW on 2023-12-31. This pattern deviates significantly from historical trends.
+2026-04-20 20:42:13 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - West - Anomalous energy consumption detected in West. Demand: 335.40 MW on 2024-01-01. This pattern deviates significantly from historical trends.
+2026-04-20 20:49:23 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-20 20:49:23 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-20 20:51:29 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-20 20:51:29 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-20 21:01:26 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-20 21:01:26 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-20 21:09:41 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-20 21:09:41 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-21 11:21:14 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-21 11:21:14 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-04-21 11:21:14 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-04-21 11:21:14 | INFO     | [Prediction Agent] Prediction Agent performing: anomaly_detection
+2026-04-21 11:21:14 | INFO     | [Prediction Agent] Prediction Agent completed: anomaly_detection
+2026-04-21 11:21:14 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-21 11:21:14 | INFO     | [Alert Agent] Alert Agent performing: comprehensive_monitoring
+2026-04-21 11:21:14 | INFO     | [Alert Agent] Suppressed duplicate alert: anomaly_North
+2026-04-21 11:21:14 | INFO     | [Alert Agent] Alert Agent completed: comprehensive_monitoring
+2026-04-21 11:21:14 | WARNING  | [Alert Agent] Alert generated: [MEDIUM] Peak Demand Alert - North - Energy demand in North has exceeded threshold. Current: 650.50 MW, Threshold: 600.00 MW (8.4% over limit)
+2026-04-21 11:21:14 | WARNING  | [Alert Agent] Alert generated: [HIGH] Extended Outage - South - The South region experienced an extended outage. Duration: 5.0 hours, Threshold: 3.0 hours. Immediate attention required.
+2026-04-21 11:21:14 | WARNING  | [Alert Agent] Alert generated: [CRITICAL] Anomalous Consumption Pattern - North - Anomalous energy consumption detected in North. Demand: 650.50 MW on 2023-12-31. This pattern deviates significantly from historical trends.
+2026-04-21 11:21:14 | WARNING  | [Alert Agent] Alert generated: [HIGH] Anomalous Consumption Pattern - West - Anomalous energy consumption detected in West. Demand: 335.40 MW on 2024-01-01. This pattern deviates significantly from historical trends.
+2026-04-21 11:31:22 | INFO     | [Prediction Agent] Prediction Agent initialized and ready
+2026-04-21 11:31:22 | INFO     | [Alert Agent] Alert Agent initialized and ready
+2026-04-21 11:57:29 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-04-21 11:57:29 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-04-21 15:54:05 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-04-21 15:54:05 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting
+2026-04-21 16:34:34 | INFO     | [Prediction Agent] Prediction Agent performing: demand_forecasting
+2026-04-21 16:34:34 | INFO     | [Prediction Agent] Prediction Agent completed: demand_forecasting

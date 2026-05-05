@@ -83,26 +83,46 @@ class EnergyRepository:
             .first()
     
     @staticmethod
-    def get_all(db: Session, limit: int = 1000) -> List[EnergyConsumption]:
+    def get_all(db: Session, limit: Optional[int] = None) -> List[EnergyConsumption]:
         """Get all energy records."""
-        return db.query(EnergyConsumption)\
-            .order_by(desc(EnergyConsumption.date))\
-            .limit(limit)\
-            .all()
+        query = db.query(EnergyConsumption).order_by(desc(EnergyConsumption.date))
+        if limit is not None:
+            query = query.limit(limit)
+        return query.all()
     
     @staticmethod
-    def get_all_energy_records(db: Session, limit: int = 1000) -> List[EnergyConsumption]:
+    def get_all_energy_records(db: Session, limit: Optional[int] = None) -> List[EnergyConsumption]:
         """Alias for get_all - for API compatibility."""
         return EnergyRepository.get_all(db, limit)
     
     @staticmethod
-    def get_by_region(db: Session, region: str, limit: int = 1000) -> List[EnergyConsumption]:
+    def get_by_region(db: Session, region: str, limit: Optional[int] = None) -> List[EnergyConsumption]:
         """Get energy records by region."""
-        return db.query(EnergyConsumption)\
+        query = db.query(EnergyConsumption)\
             .filter(EnergyConsumption.region == region)\
-            .order_by(desc(EnergyConsumption.date))\
-            .limit(limit)\
+            .order_by(desc(EnergyConsumption.date))
+        if limit is not None:
+            query = query.limit(limit)
+        return query.all()
+
+    @staticmethod
+    def get_paginated(
+        db: Session,
+        offset: int,
+        page_size: int,
+        region: Optional[str] = None
+    ) -> tuple[List[EnergyConsumption], int]:
+        """Get paginated energy records and total count directly from DB."""
+        base_query = db.query(EnergyConsumption)
+        if region:
+            base_query = base_query.filter(EnergyConsumption.region == region)
+
+        total = base_query.count()
+        records = base_query.order_by(desc(EnergyConsumption.date))\
+            .offset(offset)\
+            .limit(page_size)\
             .all()
+        return records, total
 
 
 class OutageRepository:
@@ -171,15 +191,15 @@ class OutageRepository:
             .all()
     
     @staticmethod
-    def get_all(db: Session, limit: int = 1000) -> List[Outage]:
+    def get_all(db: Session, limit: Optional[int] = None) -> List[Outage]:
         """Get all outage records."""
-        return db.query(Outage)\
-            .order_by(desc(Outage.created_at))\
-            .limit(limit)\
-            .all()
+        query = db.query(Outage).order_by(desc(Outage.created_at))
+        if limit is not None:
+            query = query.limit(limit)
+        return query.all()
     
     @staticmethod
-    def get_all_outage_records(db: Session, limit: int = 1000) -> List[Outage]:
+    def get_all_outage_records(db: Session, limit: Optional[int] = None) -> List[Outage]:
         """Alias for get_all - for API compatibility."""
         return OutageRepository.get_all(db, limit)
     
@@ -276,9 +296,16 @@ class AlertRepository:
         region: Optional[str] = None,
         threshold_value: Optional[float] = None,
         actual_value: Optional[float] = None,
-        additional_metadata: Optional[Dict] = None
+        additional_metadata: Optional[Dict] = None,
+        metadata: Optional[Dict] = None
     ) -> Alert:
-        """Create new alert."""
+        """Create new alert.
+
+        Accepts both `additional_metadata` and legacy `metadata` for compatibility.
+        """
+        if additional_metadata is None and metadata is not None:
+            additional_metadata = metadata
+
         alert = Alert(
             alert_type=alert_type,
             severity=severity,

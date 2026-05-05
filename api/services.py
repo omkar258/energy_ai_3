@@ -194,6 +194,7 @@ class APIService:
             # Get data from database
             energy_records_db = repository.EnergyRepository.get_all_energy_records(db)
             outage_records_db = repository.OutageRepository.get_all_outage_records(db)
+            anomalies: List[Dict[str, Any]] = []
             
             # Convert to data models
             energy_records = [
